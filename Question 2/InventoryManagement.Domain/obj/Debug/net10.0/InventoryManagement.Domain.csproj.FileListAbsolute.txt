@@ -1,0 +1,12 @@
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/InventoryManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/InventoryManagement.Domain.AssemblyInfoInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/InventoryManagement.Domain.AssemblyInfo.cs
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/InventoryManagement.Domain.csproj.CoreCompileInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/InventoryManagement.Domain.csproj.AssemblyReference.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/bin/Debug/net10.0/InventoryManagement.Domain.deps.json
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/bin/Debug/net10.0/InventoryManagement.Domain.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/bin/Debug/net10.0/InventoryManagement.Domain.pdb
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/InventoryManagement.Domain.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/refint/InventoryManagement.Domain.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/InventoryManagement.Domain.pdb
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Domain/obj/Debug/net10.0/ref/InventoryManagement.Domain.dll

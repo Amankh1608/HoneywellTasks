@@ -1,0 +1,8 @@
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/InventoryManagement.API.csproj.AssemblyReference.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/InventoryManagement.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/InventoryManagement.API.AssemblyInfoInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/InventoryManagement.API.AssemblyInfo.cs
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/InventoryManagement.API.csproj.CoreCompileInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/InventoryManagement.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/obj/Debug/net10.0/InventoryManagement.API.MvcApplicationPartsAssemblyInfo.cache

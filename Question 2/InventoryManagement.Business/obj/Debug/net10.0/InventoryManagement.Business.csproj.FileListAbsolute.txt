@@ -1,0 +1,15 @@
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/InventoryManagement.Business.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/InventoryManagement.Business.AssemblyInfoInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/InventoryManagement.Business.AssemblyInfo.cs
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/InventoryManagement.Business.csproj.CoreCompileInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/bin/Debug/net10.0/InventoryManagement.Business.deps.json
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/bin/Debug/net10.0/InventoryManagement.Business.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/bin/Debug/net10.0/InventoryManagement.Business.pdb
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/bin/Debug/net10.0/InventoryManagement.Domain.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/bin/Debug/net10.0/InventoryManagement.Domain.pdb
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/InventoryManagement.Business.csproj.AssemblyReference.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/Inventor.064D3A82.Up2Date
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/InventoryManagement.Business.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/refint/InventoryManagement.Business.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/InventoryManagement.Business.pdb
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.Business/obj/Debug/net10.0/ref/InventoryManagement.Business.dll

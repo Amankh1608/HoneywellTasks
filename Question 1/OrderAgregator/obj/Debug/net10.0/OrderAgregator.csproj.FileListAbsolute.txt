@@ -1,0 +1,14 @@
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/bin/Debug/net10.0/OrderAgregator
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/bin/Debug/net10.0/OrderAgregator.deps.json
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/bin/Debug/net10.0/OrderAgregator.runtimeconfig.json
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/bin/Debug/net10.0/OrderAgregator.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/bin/Debug/net10.0/OrderAgregator.pdb
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/OrderAgregator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/OrderAgregator.AssemblyInfoInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/OrderAgregator.AssemblyInfo.cs
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/OrderAgregator.csproj.CoreCompileInputs.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/OrderAgregator.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/refint/OrderAgregator.dll
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/OrderAgregator.pdb
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/OrderAgregator.genruntimeconfig.cache
+/Users/amankhare/Desktop/work/Honeywell tasks/Question 1/OrderAgregator/obj/Debug/net10.0/ref/OrderAgregator.dll

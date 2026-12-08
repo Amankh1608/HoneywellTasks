@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "tXUbefgOipI=",
+  "success": true,
+  "projectFilePath": "/Users/amankhare/Desktop/work/Honeywell tasks/Question 2/InventoryManagement.API/InventoryManagement.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/amankhare/.nuget/packages/microsoft.aspnetcore.openapi/10.0.12/microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "/Users/amankhare/.nuget/packages/microsoft.entityframeworkcore/10.0.15/microsoft.entityframeworkcore.10.0.15.nupkg.sha512",
+    "/Users/amankhare/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.15/microsoft.entityframeworkcore.abstractions.10.0.15.nupkg.sha512",
+    "/Users/amankhare/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.15/microsoft.entityframeworkcore.analyzers.10.0.15.nupkg.sha512",
+    "/Users/amankhare/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.15/microsoft.entityframeworkcore.relational.10.0.15.nupkg.sha512",
+    "/Users/amankhare/.nuget/packages/microsoft.openapi/2.12.0/microsoft.openapi.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}
